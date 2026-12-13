@@ -1,5 +1,7 @@
 # Aspectaris repository template
 
+[Aspectaris repo structure](https://github.com/swormald/aspectaris/blob/main/docs/repo-types.md#shared-structure)
+
 Create a repository from this template, give it a new UUID, and set the name,
 `repoType`, and entrypoints in `docs/manifest.json`. Keep the UUID stable after
 publication. Set GitHub Pages to GitHub Actions, then run the publish workflow.
