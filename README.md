@@ -3,10 +3,10 @@
 [Aspectaris repo structure](https://github.com/swormald/aspectaris/blob/main/docs/repo-types.md#shared-structure)
 
 Create a repository from this template, give it a new UUID, and set the name,
-`repoType`, and entrypoints in `docs/manifest.json`. Keep the UUID stable after
+`repoType`, and entrypoints in `manifest.json`. Keep the UUID stable after
 publication. Set GitHub Pages to GitHub Actions, then run the publish workflow.
 
-The workflow publishes `docs/` for static repos. A repo with a root npm lockfile
+The workflow publishes `site/` and the payload folders for static repos. A repo with a root npm lockfile
 can instead build to `dist/`, with the manifest copied into that build.
 
 | Kind | Example |
